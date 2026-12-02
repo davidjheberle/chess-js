@@ -26,7 +26,7 @@ class PromotionChoice extends UIBaseElement {
   }
 
   draw(renderer) {
-    if (this.hover || this.focused) {
+    if (this.hover || this.keyboardFocused) {
       renderer.setColor("#666");
       renderer.fillRect(this.pos.x, this.pos.y, this.width, this.height);
     }
