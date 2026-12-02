@@ -9,7 +9,8 @@ export const Key = {
 };
 
 // A row or column of things the keyboard can focus and press, such as a
-// screen's buttons. Each item has a focused flag it draws itself by, and an
+// screen's buttons. Each item has a keyboardFocused flag it draws itself by
+// (not melonJS's own read-only focused, which is for its built-in focus), and an
 // onClick to press it. Nothing is focused until a key is pressed, so the
 // mouse and touch look as they did. Up and left focus the previous item,
 // down and right the next, wrapping around at either end.
@@ -26,10 +27,10 @@ export class FocusGroup {
   // Focus the item at index, unfocusing the last one.
   focus(index) {
     if (this.items[this.index]) {
-      this.items[this.index].focused = false;
+      this.items[this.index].keyboardFocused = false;
     }
     this.index = index;
-    this.items[index].focused = true;
+    this.items[index].keyboardFocused = true;
   }
 
   // The focused item, or undefined.
