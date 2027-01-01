@@ -30,8 +30,8 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@melonjs/debug-plugin": "^16.2.1",
-    "melonjs": "^20.18.0"
+    "@melonjs/debug-plugin": "^16.4.0",
+    "melonjs": "^20.25.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
