@@ -34,7 +34,7 @@
     "melonjs": "^20.25.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.12",
     "@playwright/test": "^1.65.1",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
